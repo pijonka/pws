@@ -2,8 +2,6 @@
 
 (Note: the research paper is still a work in progress, and files in this repository may be incomplete (e.g. working notes or unfinished .tex files). If you are a **college admissions officer** or anyone else interested in learning more about this research project, I suggest checking out this README, which contains a comprehensive and accurate description of all the research conducted so far.)
 
-(Technical note (not for college admissions officers (unless they're really smart)): survey response data was scrubbed from repo history to protect respondent privacy, but unfortunately caused this public repo to have slightly broken version history. Commits after b611009 were made after the purge and are safe to revert to.)
-
 ## Overview 
 This research project aims to be a case study for a bigger question I've been wondering about all my life: **is music objective to some extent?** To produce an accurate result while realistically considering the resources of the project, it deliberately limits its scope to one chord progression (I - V - IV - iv) and one audience (those exposed to American music).
 
@@ -46,3 +44,5 @@ The McGill dataset did not contain enough uses of the I - V - IV - iv chord prog
 
 ### Discussion
 I'm planning to use the same Python modules in an analysis of a bigger dataset (scraping [Hooktheory.com](https://www.hooktheory.com/) is an interesting option), though this will most likely be done separately from this current school project.
+
+(Technical note: survey response data was scrubbed from repo history to protect respondent privacy, but unfortunately caused this public repo to have slightly broken version history. Commits after b611009 were made after the purge and are safe to revert to.)
