@@ -1,3 +1,9 @@
+# TO DO
+-   INLEIDING!
+-   Conclusie (met grafiekje maar alleen voor eerste versie)
+-   Discussie afmaken
+-   Als tijd over: verplaatsen naar derde deelvraag, "analysis/how do they combine"
+
 # DEFINED CONVENTIONS FOR WRITING
 -   File names in lstinline environment
 
