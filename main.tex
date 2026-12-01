@@ -20,7 +20,7 @@ breaklines=true
 \lstset{
     backgroundcolor=\color{codegray},
 }
-\addbibresource{bibtex}
+\bibliography{bibtex}
 
 \newcommand{\qMain}{How can the perceived enjoyment of chord progressions in terms of their harmonic complexity be mapped numerically?}
 
@@ -40,6 +40,8 @@ breaklines=true
     \newpage
     \tableofcontents
     \newpage
+    \input{sections/intro.tex}
+    \newpage
     \input{sections/theoretical-framework.tex}
     \newpage
     \input{sections/methodology.tex}
@@ -51,6 +53,8 @@ breaklines=true
     \input{sections/q3.tex}
     \newpage
     \input{sections/discussion.tex}
+    \newpage
+    \printbibliography
 \end{document}
 
 % constant color for all graphs: rgb(209, 209, 209); HEX: #d1d1d1
