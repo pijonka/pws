@@ -1,8 +1,83 @@
 # TO DO
--   INLEIDING!
--   Conclusie (met grafiekje maar alleen voor eerste versie)
--   Discussie afmaken
--   Als tijd over: verplaatsen naar derde deelvraag, "analysis/how do they combine"
+## PRIORITY
+-   References: invullen links
+-   I - V - IV - iv chord progression in hypothesis benoemen!
+-   theo framework: uitleg van audio fragment's perceived enjoyment is ZEKER niet goed. Je moet het in ieder geval gelijkstellen aan perceived enjoyment zelf
+-   Musicians could then consider the vertex, but what about others?
+-   Theo framework: "are partial frequencies" + OF A NOTE
+-   Goed bronnen vermelden bij harmonic complexity.
+-   Is het slecht dat ik "harmonic complexity" en "normalized ..." interchangeably gebruik?
+-   Theoretisch kader: begrippen bold maken
+-   Intro: Theoretical framework hoeft niet in italics
+-   Introduction: Spatie in eerste alinea intro
+-   Introduction: "it does so by ... and CALCULATING" instead of calculates
+-   a subquestion moet niet one subquestion zijn?
+-   theo framework: Is de uitleg van normalized harmonic complexity niet een beetje vaag?
+-   Discussion moet subquestion 3 nog uitleggen en de roots in de I - V - IV - iv chord progression.
+-   Theo framework(frequency ratios): a synonymous term is al impliciet, ... I guess
+-   
+
+## unsorted
+-   theo framework: as such is een beetje raar of niet?
+-   theo framework: "or something similar" is ambiguous
+-   methodology: keuze van chord progressions moeten wel onderbouwd worden!
+-   Theo framwork: "**and,** increasingly more minor forms
+-   Theo framework: benoem dat Github momenteel niet alle documenten heeft
+-   Methodology: pythagorean ratios
+-   Methodology: mentino Pythagorean ratios
+-   Methodology: mention major and minor half steps
+-   Methodology: move Python function note to discussion where it belongs
+-   Methodology: vul aan over Tenney Height uitleg
+-   Methodology: Python list beter uitleggen
+-   Methodology: a mean of each chord progression's harmonic complexity, AS OPPOSED TO ...
+-   Verklaar normalized harmonic complexity wat beter...
+-   Methodlogy: C3 : C4 : C5 dubbele punten toevoegen
+-   Methodology: note over 1% harmonic complexity verwijderen. Het wordt in discussie benoemd
+-   Methodology: C3 : C#3 dubbele punten toevoegen
+-   Methodology: GROOT TYPFOUT aan het einde van normalizedh harmonic complexity utileg. Er moeten twee komma's zijn; woorden staan dubbel; en woorden staan aan elkaar
+-   Methodology(q1): remove I think message.
+-   Methodology(q1): is het echt waar dat there's no benefit to choosing one method over the other?
+-   Methodology(q2): more specifically, this makes eligible ... klinkt een beetje raar
+-   Methodology(q2): which can be found in [bron] is fout
+-   Methodology(q2): residents is niet juist
+-   Methodology(q2): However typfout
+-   Methodology(q2): consist primarily of Dutch long-term ...s
+-   Methodology(q2): "Being USED TO PLAY"
+-   Methodology(q2): Sound rougher and less pleasant, AND THUS WERE NOT SUITABLE
+-   Methodology(q2): Moeten C4-C5 register en dat soort termen door een bron gegeven worden?
+-   Methodology(q2): It's not easier to transpose in audio software
+-   Methodology(q2): DIT IS ECHT SLECHT. Verklaring dat C4-C5 register wordt gebruikt because it sounds balanced and neutral is echt niet duidelijk
+-   Methodology(q2): Is "equilibriate" wel juist?
+-   Methodology(q2): toevallig is D major key I chord en C minor II congruent. Dus nee, dat is niet zo
+-   Methodology(q2): Het voorbeeld is ook gewoon fout. Het gaat niet over chords maar CHORD PROGRESSIONS
+-   Methodology(q2): Excel standard error was USED TO SIMPLIFY
+-   Q1: Harmonic complexity berekening toevoegen. Voorlopig normalized underscore weghalen
+-   N normalized underscore in alle berekeningen zetten
+-   Q1: DO NOT MENTION CHORD PROGRESSION C EXCLUSLIVELY
+-   Q1: are DISPLAYED SIMPLIFIED, not just simplified
+-   Elke figure x een "figure x" caption geven
+-   Q1: misschien "progressively increase, with B through F incrementing linearly"
+-   Q1(conclusion): haal chord D weg in vergelijking
+-   Q2(intro): HAAL WEG empirical data
+-   Q2: FIGURE updaten en mooier maken
+-   Zijn de "conclusions" daadwerkelijk conclusions als ze alleenmaar analyzeren? Eigenlijk hebben beide subconclusions nul toegevoegde waarde
+-   Q2: is het juiste taalgebruik om te zeggen the chord progressions increase/decrease in H or E
+-   Discussion: quality and trustworthiness lijken belangrijk maar zijn eigenlijk een beetje arbitrary
+-   Discussion(interval ratios): equal temperament is niet one of the more precise, het is THE MOST PRECISE
+-   x **-** y notation is ambiguous; is het een min? Is het "to"? Verander
+-   Discussion(interval ratios): KOMMA, but in fact this is FALSE
+-   Discussion(interval ratios): consider that ... : is FOUT. Dubbele punt hoort hier niet
+-   Discussion(interval ratios): Significantly different RESULTS
+-   Discussion(interval ratios): waarom een onderstreping
+-   Discussion(representativeness): weer "long-term residents" en "more specifically"!!
+-   Discussion: het zou netjes zijn om overal te hebben staan "from this it could be argued that x"
+-   Discussion(survey): dubbele spatie bij HOWEVER
+-   Discussion(survey): noem je al dit uberhaupt een margin of error
+-   Conclusion: "AS FOLLOWS"
+-   Conclusion(q2 explanation): used a survey AND MAPPED perceived enjoyment — to keep with earlier convention
+-   Conclusion(q2 explanation): to a scale BETWEEN 1 AND 5
+-   Conclusion(line of best fit): VERANDER DE X NAAR EEN H
+-   Conclusion(conclusion after line): "plausibly" is heel getint en ik weet niet of dit het juiste woord is hier
 
 # DEFINED CONVENTIONS FOR WRITING
 -   File names in lstinline environment
