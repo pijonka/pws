@@ -1,8 +1,5 @@
 # TO DO
 ## PRIORITY
--   Methodology: mention major and minor half steps
--   Methodology: move Python function note to discussion where it belongs
--   Methodology: vul aan over Tenney Height uitleg
 -   Methodology: Python list beter uitleggen
 -   Methodology: a mean of each chord progression's harmonic complexity, AS OPPOSED TO ...
 -   Methodology(q2): "Being USED TO PLAY"
@@ -27,6 +24,7 @@
 -   Conclusion(conclusion after line): "plausibly" is heel getint en ik weet niet of dit het juiste woord is hier
 -   Bronnen beter maken
 -   Methodology(q1): Berekening fixen
+-   Mention de Git commits als log
 
 
 ## unsorted
@@ -72,6 +70,7 @@
 -   Conclusion: "AS FOLLOWS"
 -   Conclusion(q2 explanation): used a survey AND MAPPED perceived enjoyment — to keep with earlier convention
 -   Conclusion(q2 explanation): to a scale BETWEEN 1 AND 5
+-   Discussion: (note: this Python function is essentially redundant, because these triad ratios do not necessarily calculate anything that isn't externally known. A later refactor of the \lstinline[]|results.py| function could hardcode these values.)
 
 # DEFINED CONVENTIONS FOR WRITING
 -   File names in lstinline environment

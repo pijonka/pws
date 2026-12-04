@@ -11,13 +11,13 @@ Chord progressions H to J are also included to strengthen the validity of the li
 \subsection{Subquestion 1: \qI}
 To limit the scope of this research paper, harmonic complexity is calculated without introducing the nuance of key differences. Offering rational frequency ratios that are congruent among different keys and compatible with Tenney Height, 5-limit just intonation frequency ratios were used. Pythagorean ratios were considered instead, but ultimately decided against; this was chosen because, despite being more precise, they contend that a major chord is more harmonically complex than a minor chord, which can be proven false by comparing sizes of the equal temperament calculations:
 
-\center{(Berekening moet nog gedaan worden want ik weet niet hoe je een three-term ratio $a : b : c$ als één decimaal getal noteert)}
+(Berekening moet nog gedaan worden want ik weet niet hoe je een three-term ratio $a : b : c$ als één decimaal getal noteert)
 
 Five-limit just intonation has a ratio for both major and minor half-steps. Considering that this research paper does not introduce key differences in calculations of harmonic complexity, either one could be used for the calculation of harmonic complexity of the adjacent triad. The minor half-step ratio was chosen, because the goal of the adjacent triad was to be a maximum bound of harmonic complexity, and the minor half-step, being slightly more complex, was better suited for this role.
 
-Interval ratios were obtained from the appendix of \textcite{arithmetic_of_listening} [mention major/minor half step?]. They were then converted to three term triad ratios through a simple Python function [(note: this Python function is essentially redundant, because these triad ratios do not necessarily calculate anything that isn't externally known. A later refactor of the \lstinline[]|results.py| function could hardcode these values.)], so that each triad's harmonic complexity could be calculated through Tenney Height. 
+Interval ratios were obtained from the appendix of \textcite{arithmetic_of_listening} [mention major/minor half step?]. They were then converted to three term triad ratios through a simple Python function, so that each triad's harmonic complexity could be calculated through Tenney Height. 
 
-The Tenney Height function is used to calculate harmonic complexity, because it is widely recognized to [ja wat eigenlijk]
+The Tenney Height function is adopted to calculate harmonic complexity. In \textcite{john-cage}, James Tenney explains why this function works for the calculation of harmonic complexity.
 
 The harmonic complexity of each chord in a chord progression is made into a Python list. The mean of this list is taken to receive a mean harmonic complexity of this chord progression. This is done to get a single numeric value corresponding to each researched chord progression's harmonic complexity.
 
@@ -27,11 +27,11 @@ The normalized harmonic complexity of the chord progression's mean harmonic comp
 
 
 \subsection{Subquestion 2 \qII}
-The target population of this research paper's survey is defined as ``audiences exposed to American music''. More specifically, this makes eligible long-term residents of any country whose Spotify top 200 contains a share of 10\%+ American music \parencite{spotify-top-200-countries}. With ``long term residents'' is meant: people who live in a country for most of their upbringing.However, due to the limited resources of this research paper, the realized sample (34 people) consists primarily of Dutch citizens. 
+The target population of this research paper's survey is defined as ``audiences exposed to American music''. More specifically, this makes eligible long-term residents of any country whose Spotify top 200 contains a share of 10\%+ American music \parencite{spotify-top-200-countries}. With ``long term residents'' is meant: people who live in a country for most of their upbringing. However, due to the limited resources of this research paper, the realized sample (34 people) consists primarily of Dutch citizens. 
 
-The survey used audio fragments of the SGM piano soundfont \parencite{sgm-soundfont} playing chord progressions A through J [a soundfont doesn't play?]. A piano was used in place of pure sine waves because those sound notably rougher and less pleasant to listen to.
+The survey used audio fragments of the SGM piano soundfont \parencite{sgm-soundfont} playing chord progressions A through J. A piano was used in place of pure sine waves because those sound notably rougher and less pleasant to listen to.
 
-Each chord progression was played in C major and in the C4-C5 register. C major was chosen because the C major key, being only white keys, was easier to transpose in audio software; there is otherwise no reason to prefer any key over another. The C4-C5 register was chosen because this register sits in the higher-middle of the piano, sounding balanced and neutral and therefore producing a representative result of the chord progressions' enjoyment [maar maakt "balanced and neutral" het echt representative?]
+Each chord progression was played in C major and in the C4-C5 register. C major was chosen arbitrarily; there is no reason to prefer any key over another. The C4-C5 register was chosen because this register sits in the higher-middle of the piano, sounding balanced and neutral and therefore avoiding the possible nuance of complexity given lower or higher registers.
 
 Each chord progression was played in the same key to equilibriate comparisons between chord progressions. Playing a D major key I chord and then an C minor key II chord would have added nuances between keys to the factors being researched, which is outside of the scope of this research paper.
 
