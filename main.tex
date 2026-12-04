@@ -1,15 +1,17 @@
 \documentclass[a4paper]{article}
-
 \usepackage{amsmath}
 \usepackage{graphicx}
 \usepackage{wrapfig}
 \usepackage{listings}
+\usepackage{babel}
 \lstset{
 basicstyle=\small\ttfamily,
 columns=flexible,
 breaklines=true
 }
+\usepackage{csquotes}
 \usepackage{biblatex}
+% \usepackage[backend=biber,style=apa]{biblatex}
 \usepackage{units}
 \usepackage{xcolor}
 \usepackage{float}
@@ -20,7 +22,7 @@ breaklines=true
 \lstset{
     backgroundcolor=\color{codegray},
 }
-\bibliography{bibtex}
+\addbibresource{bibtex.bib}
 
 \newcommand{\qMain}{How can the perceived enjoyment of chord progressions in terms of their normalized harmonic complexity be mapped numerically?}
 
