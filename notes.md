@@ -1,13 +1,5 @@
 # TO DO
 ## PRIORITY
--   References: invullen links
--   I - V - IV - iv chord progression in hypothesis benoemen!
--   Methodology: GROOT TYPFOUT aan het einde van normalizedh harmonic complexity utileg. Er moeten twee komma's zijn; woorden staan dubbel; en woorden staan aan elkaar
--   Methodology(q2): which can be found in [bron] is fout
--   theo framework: uitleg van audio fragment's perceived enjoyment is ZEKER niet goed. Je moet het in ieder geval gelijkstellen aan perceived enjoyment zelf
--   methodology: keuze van chord progressions moeten wel onderbouwd worden!
--   Methodology: pythagorean ratios
--   Methodology: mentino Pythagorean ratios
 -   Methodology: mention major and minor half steps
 -   Methodology: move Python function note to discussion where it belongs
 -   Methodology: vul aan over Tenney Height uitleg
@@ -32,7 +24,10 @@
 -   theo framework: Is de uitleg van normalized harmonic complexity niet een beetje vaag?
 -   Discussion moet subquestion 3 nog uitleggen en de roots in de I - V - IV - iv chord progression.
 -   Theo framework(frequency ratios): a synonymous term is al impliciet, ... I guess
--   
+-   Conclusion(conclusion after line): "plausibly" is heel getint en ik weet niet of dit het juiste woord is hier
+-   Bronnen beter maken
+-   Methodology(q1): Berekening fixen
+
 
 ## unsorted
 -   theo framework: as such is een beetje raar of niet?
@@ -77,7 +72,6 @@
 -   Conclusion: "AS FOLLOWS"
 -   Conclusion(q2 explanation): used a survey AND MAPPED perceived enjoyment — to keep with earlier convention
 -   Conclusion(q2 explanation): to a scale BETWEEN 1 AND 5
--   Conclusion(conclusion after line): "plausibly" is heel getint en ik weet niet of dit het juiste woord is hier
 
 # DEFINED CONVENTIONS FOR WRITING
 -   File names in lstinline environment
