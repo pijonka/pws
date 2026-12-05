@@ -9,7 +9,10 @@ Chord progressions A to F are chosen because they take a chord progression with 
 Chord progressions H to J are also included to strengthen the validity of the line of best fit.
 
 \subsection{Subquestion 1: \qI}
-To limit the scope of this research paper, harmonic complexity is calculated without introducing the nuance of key differences. Offering rational frequency ratios that are congruent among different keys and compatible with Tenney Height, 5-limit just intonation frequency ratios were used. Pythagorean ratios were considered instead, but ultimately decided against; this was chosen because, despite being more precise, they contend that a major chord is more harmonically complex than a minor chord, which can be proven false by comparing sizes of the equal temperament calculations:
+To limit the scope of this research paper, harmonic complexity is calculated without introducing the nuance of key differences. Offering rational frequency ratios that are congruent among different keys and compatible with Tenney Height, five-limit just intonation frequency ratios were used. Pythagorean ratios were considered instead, but ultimately decided against; this was chosen because, despite being more precise, they contend that a major chord is more harmonically complex than a minor chord, which can be proven false by comparing sizes of the equal temperament calculations:
+
+\[ \text{major triad } = \frac{2^{1}}{} \]
+[hoe werkt equal temperament ook alweer?]
 
 (Berekening moet nog gedaan worden want ik weet niet hoe je een three-term ratio $a : b : c$ als één decimaal getal noteert)
 
@@ -17,7 +20,7 @@ Five-limit just intonation has a ratio for both major and minor half-steps. Cons
 
 Interval ratios were obtained from the appendix of \textcite{arithmetic_of_listening} [mention major/minor half step?]. They were then converted to three term triad ratios through a simple Python function, so that each triad's harmonic complexity could be calculated through Tenney Height. 
 
-The Tenney Height function is adopted to calculate harmonic complexity. In \textcite{john-cage}, James Tenney explains why this function works for the calculation of harmonic complexity.
+The Tenney Height function is adopted to calculate harmonic complexity. Information on the usage of Tenney Height was retrieved from \textcite{divisions-of-tetrachord-website}. In \textcite{john-cage}, James Tenney explains why this function works for the measurement of harmonic complexity.
 
 The harmonic complexity of each chord in a chord progression is made into a Python list. The mean of this list is taken to receive a mean harmonic complexity of this chord progression. This is done to get a single numeric value corresponding to each researched chord progression's harmonic complexity.
 

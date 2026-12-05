@@ -1,33 +1,9 @@
 # TO DO
 ## PRIORITY
--   Conclusion(line of best fit): VERANDER DE X NAAR EEN H
--   Musicians could then consider the vertex, but what about others?
--   Theo framework: "are partial frequencies" + OF A NOTE
--   Goed bronnen vermelden bij harmonic complexity.
--   Is het slecht dat ik "harmonic complexity" en "normalized ..." interchangeably gebruik?
--   Theoretisch kader: begrippen bold maken
--   Intro: Theoretical framework hoeft niet in italics
--   Introduction: Spatie in eerste alinea intro
--   Introduction: "it does so by ... and CALCULATING" instead of calculates
--   a subquestion moet niet one subquestion zijn?
--   theo framework: Is de uitleg van normalized harmonic complexity niet een beetje vaag?
--   Discussion moet subquestion 3 nog uitleggen en de roots in de I - V - IV - iv chord progression.
--   Theo framework(frequency ratios): a synonymous term is al impliciet, ... I guess
--   Conclusion(conclusion after line): "plausibly" is heel genuanceerd en ik weet niet of dit het juiste woord is hier
--   Bronnen beter maken
--   Methodology(q1): Berekening fixen
--   Mention de Git commits als log
--   Methodology(q2): Moeten C4-C5 register en dat soort termen door een bron gegeven worden?
-
-
-## unsorted
--   vaak 5 in plaats van five in five-limit gebruikt. DAt moet veranderd worden
 -   Methodology(q2): Sound rougher and less pleasant, AND THUS WERE NOT SUITABLE
 -   Methodology: Python list beter uitleggen
 -   Methodology(q2): "Being USED TO PLAY"
 -   Methodology: a mean of each chord progression's harmonic complexity, AS OPPOSED TO ...
-
--   theo framework: as such is een beetje raar of niet?
 -   theo framework: "or something similar" is ambiguous
 -   Theo framwork: "**and,** increasingly more minor forms
 -   Theo framework: benoem dat Github momenteel niet alle documenten heeft
@@ -70,6 +46,17 @@
 -   Conclusion(q2 explanation): used a survey AND MAPPED perceived enjoyment — to keep with earlier convention
 -   Conclusion(q2 explanation): to a scale BETWEEN 1 AND 5
 -   Discussion: (note: this Python function is essentially redundant, because these triad ratios do not necessarily calculate anything that isn't externally known. A later refactor of the \lstinline[]|results.py| function could hardcode these values.)
+-   Discussion moet subquestion 3 nog uitleggen en de roots in de I - V - IV - iv chord progression.
+-   Q2(results): these values were ROUNDED and entered in Excel
+
+## Standby als je wifi hebt
+-   Methodology(q1): Berekening fixen
+-   Bronnen beter maken
+-   Methodology(q2): Moeten C4-C5 register en dat soort termen door een bron gegeven worden?
+-   Theoretical framework(frequency ratios) add supporting sine wave graph of octave
+
+
+## unsorted
 
 # DEFINED CONVENTIONS FOR WRITING
 -   File names in lstinline environment

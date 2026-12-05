@@ -4,9 +4,9 @@ This research paper uses certain terms with ambiguous definitions. This section 
 
 \subsection{Frequency ratios and their harmonic complexity}
 
-The framework of this research paper is \textbf{frequency ratios}. These are also often referred to as interval ratios, a synonymous term. Over the course of this research paper, they are expressed as a mathematical ratio of the form $a : b$ (when two notes are assessed) or $a : b : c$ (when three notes are assessed), where $a$, $b$, and $c$ are partial frequencies. Information on frequency ratios was retrieved from \textcite{arithmetic_of_listening}.
+The framework of this research paper is \textbf{frequency ratios}. These are also often referred to as \textbf{interval ratios}, a synonymous term. Over the course of this research paper, they are expressed as a mathematical ratio of the form $a : b$ (when two notes are assessed) or $a : b : c$ (when three notes are assessed), where each letter resembles the amount of beats that a note plays. Information on frequency ratios was retrieved from \textcite{arithmetic_of_listening}.
 
-Harmonic complexity is an inherent property of frequency ratios. It can be measured by taking a reduced frequency ratio $a : b$ or $a : b : c$ and plugging it into the Tenney Height function. The Tenney Height function is defined for two-term ratios as: 
+\textbf{Harmonic complexity} is an inherent property of frequency ratios. It can be measured by taking a reduced frequency ratio $a : b$ or $a : b : c$ and plugging it into the \textbf{Tenney Height} function. The Tenney Height function is defined for two-term ratios as: 
 
 \[T(a, b) = \log_{2}(a * b)\]
 
@@ -14,28 +14,26 @@ Or for three-term ratios as:
 
 \[T(a, b, c) = \log_{2}(a * b * c)\]
 
-\parencite{divisions-of-tetrachord-website}
+Information on Tenney Height was retrieved from \textcite{divisions-of-tetrachord-website}.
 
-Tenney Height only works with reduced frequency ratios, not with equal temperament. There are different ways to approximate frequency ratios when equal temperament is not used, and using different types of approximations causes imbalances in results. As such, it is imperative to define a just intonation approximation that all calculations consistently use. This research paper uses five-limit just intonation frequency ratios.
+Tenney Height only works with reduced frequency ratios, not with equal temperament. There are different ways to approximate frequency ratios when equal temperament is not used, and using different types of approximations causes imbalances in results. As such, it is imperative to define a just intonation approximation that all calculations consistently use. This research paper uses \textbf{five-limit just intonation frequency ratios}.
 
-Tenney Height's output is positively related to harmonic complexity, but has no defined scale. This makes its output hard to understand and compare. Over the course of this research paper, ``normalized harmonic complexity'' is used instead of pure Tenney Height output. This takes the Tenney Height output and normalizes it to a scale of $0-100\%$ harmonic complexity. The minimum value, being 0\% harmonic complexity, is set to the output of Tenney Height with the ratio of a double octave (e.g. $C3 : C4 : C5$). The maximum value, being 100\% harmonic complexity, is set to the output of Tenney Height with the ratio of an adjacent triad (e.g. $C3 : C\#3 : D3$). 
-
-\begin{figure}
-% figure of a C4 on sheet
-% figure of a C4 as a wave
-\end{figure}
+Tenney Height's output is positively related to harmonic complexity, but has no defined scale. This makes its output hard to understand and compare. Over the course of this research paper, \textbf{``normalized harmonic complexity''} is used instead of pure Tenney Height output. This takes Tenney Height output and normalizes it to a scale of $0-100\%$ harmonic complexity. The minimum value, being 0\% harmonic complexity, is set to the output of Tenney Height with the ratio of a double octave (e.g. $C3 : C4 : C5$). The maximum value, being 100\% harmonic complexity, is set to the output of Tenney Height with the ratio of an adjacent triad (e.g. $C3 : C\#3 : D3$). 
 
 \subsection{Perceived enjoyment}
-\textbf{Perceived enjoyment}, over the course of this research paper, is defined as a value between 1 and 5. An individual's perceived enjoyment of an audio fragment is an integer between 1 and 5 that any individual subjectively assigns while listening to an audio fragment. 
+\textbf{Perceived enjoyment}, over the course of this research paper, is defined as a value between 1 and 5. An individual's perceived enjoyment of an audio fragment is an integer between 1 and 5 that said individual subjectively assigns while listening to an audio fragment. 
 
-The perceived enjoyment of an audio fragment is the mean value of multiple individuals' perceived enjoyment of an audio fragment; this value is between 1 and 5. The perceived enjoyment of a chord progression is predicated on the perceived enjoyment of an audio fragment playing that chord progression.
+The perceived enjoyment of an audio fragment is the mean value of multiple individuals' perceived enjoyment of an audio fragment; this value is between 1 and 5. The perceived enjoyment of a chord progression is predicated on the perceived enjoyment of an audio fragment playing that chord progression; their values are therefore congruent.
+
+When ``perceived enjoyment'' is referred to ambiguously over the course of this research paper, the perceived enjoyment of any chord progression is meant.
 
 A perceived enjoyment 1 of an audio fragment, conceptually, means that, on average, individuals ``didn't enjoy'' listening to the audio fragment; a perceived enjoyment 5 means that, on average, individuals ``enjoyed [listening to the audio fragment] a lot''. These definitions are mentioned in the survey.
 
 \subsection{Chords and chord progressions}
 Note that when ``A through C'' or something similar is said during the course of this research paper, it is implied to be inclusive as such: \{A, B, C\}. 
 
-This research paper poses a question about the properties perceived enjoyment and normalized harmonic complexity. Both properties are present in any chord progression. To minimize the scope of the research paper, ten are chosen. The chord progressions are often referred to by a letter A through J. Each letter A through J corresponds to a chord progression.  This relation is defined in this list:
+This research paper poses a question about the properties perceived enjoyment and normalized harmonic complexity. Both properties are present in any chord progression. To minimize the scope of the research paper, ten are chosen. The chord progressions are often referred to by a letter A through J. Each letter A through J corresponds to a chord progression. \textbf{Letters are assigned to chord progressions in this list:}
+
 \begin{itemize}
     \item A = double octave (e.g. $C3 : C4: C5$)
     \item B = I - V - IV - IV
@@ -44,7 +42,6 @@ This research paper poses a question about the properties perceived enjoyment an
     \item E = I - v - iv - iv
     \item F = i - v - iv - iv
     \item G = adjacent triad (e.g. $C3 : C\#3: D3$)
-
     \item H = I - V - vi - IV
     \item I = vi - V - IV - v
     \item J = I - vi - IV - V
