@@ -1,13 +1,13 @@
 \section{\qI}
 
 \subsection{Introduction}
-This subquestion is answered by calculating the normalized harmonic complexity of chord progressions A through J, then comparing chord progression C to the other chord progressions.
+This subquestion is answered by calculating the normalized harmonic complexity of chord progressions A through J.
 
-The subquestion's calculations of harmonic complexity can be simplified through the following formula:
+The section ``\nameref{sec: methodology}'' contains a comprehensive explanation of this subquestion's calculations, but they are simplified through the following formula:
 
-$$
-H_{N}(C) = 
-$$
+\[H(C_1, C_2, C_3, C_4) = \text{mean}(\text{TH}(C_1), \text{TH}(C_2), \text{TH}(C_3), \text{TH}(C_4)) \]
+
+Where any $C_x$ is three arguments $a, b, c$ corresponding to a chord's three-term interval ratio $a : b : c$ and $\text{TH}$ is the Tenney Height function.
 
 \subsection{Results}
 The following is the standard output of \lstinline[]|data/q1/results.py|:
