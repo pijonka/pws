@@ -1,11 +1,5 @@
 # TO DO
 ## PRIORITY
--   Methodology(q2): Sound rougher and less pleasant, AND THUS WERE NOT SUITABLE
--   Methodology: Python list beter uitleggen
--   Methodology(q2): "Being USED TO PLAY"
--   Methodology: a mean of each chord progression's harmonic complexity, AS OPPOSED TO ...
--   theo framework: "or something similar" is ambiguous
--   Theo framwork: "**and,** increasingly more minor forms
 -   Theo framework: benoem dat Github momenteel niet alle documenten heeft
 -   Verklaar normalized harmonic complexity wat beter...
 -   Methodlogy: C3 : C4 : C5 dubbele punten toevoegen
@@ -57,6 +51,7 @@
 
 
 ## unsorted
+-   Q2: standard error toevoegen
 
 # DEFINED CONVENTIONS FOR WRITING
 -   File names in lstinline environment

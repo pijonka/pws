@@ -22,7 +22,7 @@ Interval ratios were obtained from the appendix of \textcite{arithmetic_of_liste
 
 The Tenney Height function is adopted to calculate harmonic complexity. Information on the usage of Tenney Height was retrieved from \textcite{divisions-of-tetrachord-website}. In \textcite{john-cage}, James Tenney explains why this function works for the measurement of harmonic complexity.
 
-The harmonic complexity of each chord in a chord progression is made into a Python list. The mean of this list is taken to receive a mean harmonic complexity of this chord progression. This is done to get a single numeric value corresponding to each researched chord progression's harmonic complexity.
+The harmonic complexity of each chord in a chord progression is saved in a Python list. The mean of this list is taken to receive a mean harmonic complexity of this chord progression. This is done to get a single numeric value corresponding to each researched chord progression's harmonic complexity.
 
 \underline{Normalized} harmonic complexity takes the aforementioned harmonic complexity and normalizes it to a scale of 0-100\%. There is no universally defined minimum or maximum harmonic complexity. In this research paper's calculations, the minimum value, being 0\% harmonic complexity, is set to the output of Tenney Height with the ratio of a double octave (e.g. the ratio of C3 \: C4 \: C5). This ratio is chosen because it yields a Tenney Height result of $\log_{2}(2 * 1) = 1$, and the only reduced interval ratio that yields a lower value is the unison ($1 : 1$), which, making no real comparison with another note, is disregarded. The maximum value, 100\% harmonic complexity, is set to the output of Tenney Height with the ratio of an adjacent triad (e.g. the ratio of C3 \: C\#3 \: D3). This ratio is chosen because, in the five-limit just intonation system, there is no three-term ratio with a larger harmonic complexity.
 
@@ -32,7 +32,7 @@ The normalized harmonic complexity of the chord progression's mean harmonic comp
 \subsection{Subquestion 2 \qII}
 The target population of this research paper's survey is defined as ``audiences exposed to American music''. More specifically, this makes eligible long-term residents of any country whose Spotify top 200 contains a share of 10\%+ American music \parencite{spotify-top-200-countries}. With ``long term residents'' is meant: people who live in a country for most of their upbringing. However, due to the limited resources of this research paper, the realized sample (34 people) consists primarily of Dutch citizens. 
 
-The survey used audio fragments of the SGM piano soundfont \parencite{sgm-soundfont} playing chord progressions A through J. A piano was used in place of pure sine waves because those sound notably rougher and less pleasant to listen to.
+The survey used audio fragments of the SGM piano soundfont \parencite{sgm-soundfont} playing chord progressions A through J. A piano was used in place of pure sine waves because pianos sound less rough to listen to, thereby avoiding the possible nuance of complexity given rough sound.
 
 Each chord progression was played in C major and in the C4-C5 register. C major was chosen arbitrarily; there is no reason to prefer any key over another. The C4-C5 register was chosen because this register sits in the higher-middle of the piano, sounding balanced and neutral and therefore avoiding the possible nuance of complexity given lower or higher registers.
 
