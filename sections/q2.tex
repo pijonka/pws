@@ -1,7 +1,15 @@
-\section{\qII}
+\section{Subquestion 2: \qII}
 
 \subsection{Introduction}
 This subquestion is answered by investigating empirical data of perceived enjoyment throughout a variety of chord progressions. 
+
+The section ``\nameref{sec: methodology}'' contains a comprehensive explanation of this subquestion's calculations, but they are simplified through the following formula:
+
+$$
+E(R(C_{x})) = \text{mean}(R(C_{x}))
+$$
+
+Where $R(C_{x})$ is a Python list of survey responses of chord progression $C_{x}$ ($R(C_{A})$ would be the survey respones of chord progression A) and the mean implicitly calculates the mean of all responses.
 
 \subsection{Results}
 % RESULTS ANALYZED FROM 18/09/2026
@@ -23,7 +31,7 @@ The following is the standard output of \lstinline[]|data/q2/results.py|:
 These values were entered in an Excel sheet to create the following graph:
 
 \begin{figure}[H]
-    \includegraphics[width=\textwidth, height=\textheight]{figures/q2/perceived_enjoyment.png}
+    \includegraphics[width=\textwidth, height=600px]{figures/q2/perceived_enjoyment.png}
     \caption{Each dot resembles a chord progression. Its y-coordinate is equal to its mean perceived enjoyment.}
 \end{figure}
 
